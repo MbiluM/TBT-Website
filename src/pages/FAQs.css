@@ -1,0 +1,45 @@
+/* FAQs.css */
+.faqs {
+  background: linear-gradient(135deg, #f6b4d5, #ffb6c1, #faf2f5); /* Updated background */
+  padding: 5rem 25rem;
+  max-width: 800px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  height: 100%;
+  width: 100%;
+}
+
+.faqs h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.faqs ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.faqs li {
+  background: #ffffffcc; /* soft white overlay */
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 15px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faqs li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.faqs strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #880e4f;
+}

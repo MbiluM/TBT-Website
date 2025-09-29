@@ -1,0 +1,33 @@
+.about {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center; /* Centers the text inside the elements */
+  height: 70vh; /* Ensures it takes the full height of the viewport */
+  background: linear-gradient(135deg, #f6b4d5, #ffb6c1, #faf2f5);
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  padding-bottom: 3rem; /* Add padding to push content down slightly */
+
+}
+
+.about img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-top: 1rem;
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #ad1457; /* Optional: deep rose color */
+  
+}
+
+.about p {
+  font-size: 1.2rem;
+  color: #333;
+  max-width: 600px; /* Optional: limit the width for better readability */
+}

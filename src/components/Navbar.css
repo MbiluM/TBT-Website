@@ -1,0 +1,29 @@
+/* src/components/Navbar.css */
+.navbar {
+  background: #333;
+  color: white;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000; /* Ensures it stays above other elements */
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: white;
+}
+.logo {
+  height: 70px; /* Adjust the height of the logo */
+  width: 350px; /* Set a fixed width for the logo */
+  object-fit: cover; /* Crop the image to fit the container */
+  display: block;
+  align-items: center;
+}

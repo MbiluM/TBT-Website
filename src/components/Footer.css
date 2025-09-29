@@ -1,0 +1,37 @@
+/* Footer.css */
+
+.footer {
+    background-color: #111; /* dark background */
+    color: #f1f1f1; /* light text */
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+  
+  .footer small {
+    display: block;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    color: #bbb;
+  }
+  
+  .socials {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  
+  .socials a {
+    color: #f1f1f1;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s ease, transform 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  
+  .socials a:hover {
+    color: #ff4081; /* highlight color on hover */
+    transform: translateY(-2px);
+  }
+  
